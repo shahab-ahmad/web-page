@@ -4,8 +4,7 @@
     padding: 20px;
     position: relative;
     display: flex;
-    justify-content: center;
-    align-items: center;
+    /* justify-content: center; */
 }
 .back-home{
     position:absolute;
